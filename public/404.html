@@ -48,6 +48,12 @@
   <body>
     <h1>404</h1>
     <p>That page doesn’t exist.</p>
-    <a href="/MyPortfolio/">Go to the portfolio</a>
+    <a id="home-link" href="/">Go to the portfolio</a>
+    <script>
+      // GitHub Pages serves this file under /MyPortfolio, Vercel at the root.
+      if (window.location.pathname.startsWith("/MyPortfolio")) {
+        document.getElementById("home-link").href = "/MyPortfolio/";
+      }
+    </script>
   </body>
 </html>
