@@ -83,7 +83,7 @@ const portfolio = {
   ],
 
   resumeUrl:
-    "https://drive.google.com/file/d/1FMpL_ZMi4-TfZDIXaUtkqLkfzioTgFyc/view?usp=sharing",
+    "https://drive.google.com/file/d/18mfyyxkoBgKR0ZwqGlvjYGXnBsdNIfjK/view?usp=sharing",
 
   hero: {
     heading: "Hi, I'm Brijesh.",
@@ -92,7 +92,7 @@ const portfolio = {
     primaryCta: { label: "View projects", href: "#projects", icon: "ArrowRight" },
     resumeCta: {
       label: "Resume",
-      href: "https://drive.google.com/file/d/1FMpL_ZMi4-TfZDIXaUtkqLkfzioTgFyc/view?usp=sharing",
+      href: "https://drive.google.com/file/d/18mfyyxkoBgKR0ZwqGlvjYGXnBsdNIfjK/view?usp=sharing",
       icon: "FileText",
     },
   },
