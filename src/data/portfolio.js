@@ -61,7 +61,7 @@ const portfolio = {
   },
 
   contact: {
-    email: "bk767042@gmail.com",
+    email: "contact@brijeshkumar.xyz",
   },
 
   socials: [
@@ -77,7 +77,7 @@ const portfolio = {
     },
     {
       name: "Email",
-      href: "mailto:bk767042@gmail.com",
+      href: "mailto:contact@brijeshkumar.xyz",
       icon: "Mail",
     },
   ],
